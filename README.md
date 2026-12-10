@@ -9,16 +9,13 @@
 Требуется решить систему $Ax = d$, где $A$ — трёхдиагональная матрица:
 
 $$
-\begin{pmatrix}
+A = \begin{bmatrix}
 b_1 & c_1 &        &        &        \\
 a_2 & b_2 & c_2    &        & 0      \\
     & a_3 & b_3    & c_3    &        \\
     &     & \ddots & \ddots & \ddots \\
     &     &        & a_n    & b_n
-\end{pmatrix}
-\begin{pmatrix} x_1 \\ x_2 \\ \vdots \\ x_n \end{pmatrix}
-=
-\begin{pmatrix} d_1 \\ d_2 \\ \vdots \\ d_n \end{pmatrix}
+\end{bmatrix}, \quad a_1 = c_n = 0
 $$
 
 **Задачи работы:**
